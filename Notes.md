@@ -7,3 +7,7 @@ This Wiki contains instructions and notes for working on bradcannell.com.
 * [The bradcannell.com project board](https://github.com/orgs/brad-cannell/projects/2/views/1)
 * [The Wowchemy documentation](https://wowchemy.com/docs/)
 * [R Notes on Blogdown](https://brad-cannell.github.io/r_notes/blogdown.html)
+
+## Blog post ideas
+
+Use issues for blog post ideas. Make sure to add the blog post label so that you can easily find them.
