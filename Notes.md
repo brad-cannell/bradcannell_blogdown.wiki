@@ -11,3 +11,7 @@ This Wiki contains instructions and notes for working on bradcannell.com.
 ## Blog post ideas
 
 Use issues for blog post ideas. Make sure to add the blog post label so that you can easily find them.
+
+## Writing blog posts directly in GitHub
+
+I bet this is possible, I should add some notes detailing how here if so. 
